@@ -14,6 +14,6 @@ yum groupinstall -y "Development Tools"
 npm install -g pm2
 
 # 5. 프로젝트 클론
-su - ec2-user -c "git clone https://github.com/JaeHeong/giantstepcorp-aws-edu.git /home/ec2-user"
+su - ec2-user -c "git clone https://github.com/JaeHeong/giantstepcorp-aws-edu.git /home/ec2-user/giantstepcorp-aws-edu"
 
 echo "Development Environment Setup Complete!" > /home/ec2-user/setup_complete.txt
